@@ -5,4 +5,4 @@ This repository provides the R code for the statistical analyses reported in the
 - `2_Evaluation_Sequential_Design_S=6.R` analyses the simulation results and creates the figures.
 - `R/` contains the functions required by both scripts.
 
-This repository is archived on Zenodo [![DOI](...)](...).
+This repository is archived on Zenodo [![DOI](https://zenodo.org/badge/github/1502116748.svg)](https://doi.org/10.5281/zenodo.25387323).
